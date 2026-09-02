@@ -1,10 +1,10 @@
-# 🌸 Perfume Store - Landing Page (My First Project)
+#  Perfume Store - Landing Page (My First Project)
 
 This is my very first web development project! A structured landing page designed for a perfume storefront to practice the foundational core concepts of HTML and CSS.
 
 ---
 
-## ✨ Project Highlights
+##  Project Highlights
 
 * **Navigation & Dropdown Menu:** Header menu with a simple hover-based dropdown navigation for perfume tips.
 * **Structured Layout:** Multiple content sections showcasing perfume scents, experts, and store stories.
@@ -13,7 +13,7 @@ This is my very first web development project! A structured landing page designe
 
 ---
 
-## 🛠️ Built With
+##  Built With
 
 * **HTML:** Structure and semantic elements.
 * **CSS:** Custom styling, layout positioning, colors, and fonts.
@@ -21,7 +21,7 @@ This is my very first web development project! A structured landing page designe
 
 ---
 
-## 📁 Folder Structure
+##  Folder Structure
 
 ```text
 ├── css/
@@ -31,10 +31,9 @@ This is my very first web development project! A structured landing page designe
 ├── index.html       # Primary HTML document
 └── README.md        # Project documentation
 ```
-🚀 Future Enhancements
-📱 Add Media Queries to make the layout responsive on mobile screens.
+ Future Enhancements
+ Add Media Queries to make the layout responsive on mobile screens.
 
-⚡ Add JavaScript for interactive features like search functionality.
+ Add JavaScript for interactive features like search functionality.
 
-✍️ Author
-Created with ❤️ by Nada Sobhy
+
